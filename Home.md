@@ -12,3 +12,11 @@ klucz3=wartosc3
 ````bash
 for i in {00..99}; do for j in {0..9}; do mkdir "$i"; mkdir "$i/$j"; printf "klucz1=wartosc1\nklucz$i=wartosc$j\nklucz3=wartosc3" > "./$i/$j/${i}_${j}.ini"; done; done
 ````
+zakomentowanie 2 kolumny w plikach 5_.ini
+````bash
+find . -maxdepth 3 -type f -name '*_5.ini' -exec sed -i '2s/^/# /' {} \;
+````
+wywalenie plikow gdzie zakomentowana jest linia 2
+````bash
+zmianna1=$(grep "#" */*/*.ini | awk '{ print $1 }' | sed 's/:#//'); for i in $zmianna1; do rm $i; done
+````
