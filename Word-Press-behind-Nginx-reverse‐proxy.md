@@ -1,3 +1,4 @@
+````
 /**If we got HTTPS from Nginx, we must reply the same way */
 if ( $_SERVER['HTTP_X_FORWARDED_PROTO'] == 'https' )
 {
@@ -11,3 +12,4 @@ if ( isset($_SERVER['HTTP_X_FORWARDED_HOST']) )
 {
         $_SERVER['HTTP_HOST'] = $_SERVER['HTTP_X_FORWARDED_HOST'];
 }
+````
