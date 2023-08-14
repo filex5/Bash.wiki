@@ -1,3 +1,4 @@
+add this line on head of wp-config.php
 ````
 /**If we got HTTPS from Nginx, we must reply the same way */
 if ( $_SERVER['HTTP_X_FORWARDED_PROTO'] == 'https' )
